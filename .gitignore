@@ -1,0 +1,12 @@
+
+/examples/pde/model_output/
+/examples/pde/shape_functions/
+/examples/pde/residual/
+/examples/pde/plots/
+/examples/pde/symbolic_coef_fit/
+/examples/pde/__pycache__/
+/poly_nn/__pycache__/
+
+.png
+.npy
+.pdf
